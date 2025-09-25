@@ -1,0 +1,54 @@
+﻿<Window x:Class="CargoCostCalculator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CargoCostCalculator"
+        mc:Ignorable="d"
+        Title="Калькулятор стоимости доставки" Height="500" Width="600">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,10">
+            <Label Content="Тип транспорта:"/>
+            <ComboBox ItemsSource="{Binding Calculators}"
+                     SelectedItem="{Binding SelectedCalculator}"
+                     DisplayMemberPath="TransportType"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,10">
+            <Label Content="Тип груза:"/>
+            <ComboBox ItemsSource="{Binding CargoTypes}"
+                     SelectedItem="{Binding SelectedCargoType}"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Margin="0,0,0,10">
+            <Label Content="Вес (кг):"/>
+            <TextBox Text="{Binding Weight, UpdateSourceTrigger=PropertyChanged}"/>
+            <TextBlock Text="{Binding WeightLimit, StringFormat='Максимальный вес: {0} кг'}" Foreground="Gray"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="3" Margin="0,0,0,10">
+            <Label Content="Расстояние (км):"/>
+            <TextBox Text="{Binding Distance, UpdateSourceTrigger=PropertyChanged}"/>
+            <TextBlock Text="{Binding DistanceLimit, StringFormat='Максимальное расстояние: {0} км'}" Foreground="Gray"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="4" Margin="0,0,0,10">
+            <Label Content="Рассчитанная стоимость:"/>
+            <TextBlock Text="{Binding CalculatedCost, StringFormat=C}"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="5" Margin="0,0,0,10">
+            <TextBlock Text="{Binding ErrorMessage}" Foreground="Red"/>
+        </StackPanel>
+    </Grid>
+</Window>

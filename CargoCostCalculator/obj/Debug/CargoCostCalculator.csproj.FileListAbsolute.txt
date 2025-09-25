@@ -1,0 +1,54 @@
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.AssemblyReference.cache
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.SuggestedBindingRedirects.cache
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\MainWindow.g.cs
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\App.g.cs
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator_MarkupCompile.cache
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator_MarkupCompile.lref
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\CargoCostCalculator.exe.config
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\CargoCostCalculator.exe
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\CargoCostCalculator.pdb
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\MainWindow.baml
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.g.resources
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.Properties.Resources.resources
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.GenerateResource.cache
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.CoreCompileInputs.cache
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.exe
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.pdb
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\mazaf\source\repos\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.CopyComplete
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\CargoCostCalculator.exe.config
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\CargoCostCalculator.exe
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\CargoCostCalculator.pdb
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.dll
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.xml
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.AssemblyReference.cache
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.SuggestedBindingRedirects.cache
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\MainWindow.g.cs
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\App.g.cs
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator_MarkupCompile.cache
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator_MarkupCompile.lref
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\MainWindow.baml
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.g.resources
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.Properties.Resources.resources
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.GenerateResource.cache
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.CoreCompileInputs.cache
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.csproj.CopyComplete
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.exe
+D:\СЕССИЯ_4_СЕМЕСТР\Проектирование и тестирование ПО\CargoCostCalculator\CargoCostCalculator\obj\Debug\CargoCostCalculator.pdb
